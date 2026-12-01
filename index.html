@@ -1,0 +1,2001 @@
+<html lang="pt" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Eliseu &amp; Rabeca | Convite de Casamento — LDNcreative</title>
+
+  <!-- Google Fonts: Cormorant Garamond & Jost -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              DEFAULT: '#C9A227',
+              light: '#E5C76B',
+              dark: '#9E7B16',
+              pale: '#F7F0DC'
+            },
+            ivory: '#FDFBF7',
+            charcoal: '#141414',
+            botanical: {
+              DEFAULT: '#1A2E1A',
+              light: '#274227',
+              dark: '#101D10'
+            }
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Jost"', 'system-ui', 'sans-serif']
+          },
+          boxShadow: {
+            luxury: '0 22px 55px -12px rgba(20, 20, 20, 0.14)',
+            gold: '0 12px 32px -4px rgba(201, 162, 39, 0.38)',
+            innerGold: 'inset 0 0 0 1px rgba(201, 162, 39, 0.35)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* ==========================================================================
+       ESTILOS DE ALTA COSTURA DIGITAL — LDNcreative
+       ========================================================================== */
+    :root {
+      --gold: #C9A227;
+      --gold-light: #E5C76B;
+      --gold-dark: #9B7914;
+      --ivory: #FDFBF7;
+      --charcoal: #141414;
+      --botanical: #1A2E1A;
+    }
+
+    * {
+      -webkit-tap-highlight-color: transparent;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #DDD6C9 0%, #CFC6B6 100%);
+      color: var(--charcoal);
+      font-family: 'Jost', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Textura sutil de papel de algodão */
+    .cotton-paper {
+      background-color: #FDFBF7;
+      background-image:
+        radial-gradient(rgba(201, 162, 39, 0.055) 1px, transparent 0),
+        radial-gradient(rgba(26, 46, 26, 0.03) 1px, transparent 0);
+      background-size: 26px 26px;
+      background-position: 0 0, 13px 13px;
+    }
+
+    /* Gradiente metálico dourado animado */
+    .gold-foil-text {
+      background: linear-gradient(135deg, #9E7B16 0%, #E5C76B 28%, #C9A227 52%, #F5E29F 76%, #A68219 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-size: 200% auto;
+      animation: shimmerText 5.5s ease-in-out infinite;
+    }
+
+    .gold-metallic-bg {
+      background: linear-gradient(135deg, #B58E1D 0%, #E5C76B 48%, #C9A227 72%, #9E7B16 100%);
+    }
+
+    @keyframes shimmerText {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+
+    /* ==========================================================================
+       ENVELOPE 3D INTERATIVO DE ABERTURA COM MOLDURA DOURADA & FLORAIS
+       ========================================================================== */
+    #envelope-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background-color: #FDFBF7;
+      background-image:
+        radial-gradient(circle at 50% 40%, rgba(201, 162, 39, 0.14), transparent 68%),
+        repeating-linear-gradient(45deg, rgba(201, 162, 39, 0.02) 0px, rgba(201, 162, 39, 0.02) 1px, transparent 1px, transparent 9px);
+      transition: opacity 1.15s cubic-bezier(0.22, 1, 0.36, 1), visibility 1.15s;
+    }
+
+    #envelope-overlay.opened {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .envelope-stage {
+      perspective: 1500px;
+      width: min(90vw, 376px);
+      height: min(63vw, 262px);
+      position: relative;
+    }
+
+    .envelope-body {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(160deg, #FCF9F2 0%, #EFE8D8 100%);
+      border-radius: 16px;
+      box-shadow:
+        0 30px 65px -15px rgba(20, 20, 20, 0.25),
+        0 0 0 1px rgba(201, 162, 39, 0.42);
+      transform-style: preserve-3d;
+    }
+
+    .envelope-letter {
+      position: absolute;
+      left: 6%;
+      right: 6%;
+      bottom: 8%;
+      height: 86%;
+      background: linear-gradient(180deg, #FFFFFF 0%, #FDFBF7 100%);
+      border-radius: 12px;
+      border: 1px solid rgba(201, 162, 39, 0.55);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.09);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      text-align: center;
+      z-index: 2;
+      transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1) 0.35s;
+    }
+
+    .envelope-overlay-active .envelope-letter {
+      transform: translateY(-62%) scale(1.04);
+    }
+
+    .envelope-pocket {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      border-radius: 16px;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .envelope-pocket::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, #F9F5EB 49.5%, rgba(201, 162, 39, 0.3) 50%, transparent 50.5%);
+      clip-path: polygon(0 0, 52% 54%, 0 100%);
+    }
+
+    .envelope-pocket::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(225deg, #F5EFE2 49.5%, rgba(201, 162, 39, 0.3) 50%, transparent 50.5%);
+      clip-path: polygon(100% 0, 48% 54%, 100% 100%);
+    }
+
+    .envelope-bottom-flap {
+      position: absolute;
+      inset: 0;
+      z-index: 4;
+      background: linear-gradient(0deg, #ECE4D2 0%, #FAF6ED 92%);
+      clip-path: polygon(0 100%, 50% 46%, 100% 100%);
+      border-bottom-left-radius: 16px;
+      border-bottom-right-radius: 16px;
+      pointer-events: none;
+    }
+
+    .envelope-top-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 58%;
+      z-index: 5;
+      transform-origin: top center;
+      transform-style: preserve-3d;
+      transition: transform 0.95s cubic-bezier(0.4, 0, 0.2, 1), z-index 0.1s linear 0.45s;
+      pointer-events: none;
+    }
+
+    .envelope-top-flap-shape {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(180deg, #FAF6EC 0%, #EBE2CE 100%);
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      border-top-left-radius: 16px;
+      border-top-right-radius: 16px;
+      filter: drop-shadow(0 6px 12px rgba(20, 20, 20, 0.14));
+    }
+
+    .envelope-overlay-active .envelope-top-flap {
+      transform: rotateX(180deg);
+      z-index: 1;
+    }
+
+    /* Selo de Cera Dourado 3D */
+    .wax-seal-btn {
+      position: absolute;
+      top: 52%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 10;
+      width: 88px;
+      height: 88px;
+      border-radius: 9999px;
+      background: radial-gradient(circle at 32% 28%, #F6E199 0%, #C9A227 48%, #8F6D0E 92%, #6E5207 100%);
+      box-shadow:
+        0 14px 30px rgba(20, 20, 20, 0.36),
+        0 0 0 4px rgba(201, 162, 39, 0.28),
+        inset 0 2px 6px rgba(255, 250, 224, 0.75),
+        inset 0 -4px 8px rgba(84, 61, 4, 0.75);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.4s ease;
+      animation: sealPulse 2.8s infinite ease-in-out;
+    }
+
+    .wax-seal-btn::before {
+      content: '';
+      position: absolute;
+      inset: 7px;
+      border-radius: 9999px;
+      border: 1.5px solid rgba(255, 248, 220, 0.7);
+      box-shadow: inset 0 1px 3px rgba(92, 67, 5, 0.6);
+    }
+
+    .wax-seal-btn:hover,
+    .wax-seal-btn:active {
+      transform: translate(-50%, -50%) scale(1.08);
+    }
+
+    .envelope-overlay-active .wax-seal-btn {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.6);
+      pointer-events: none;
+    }
+
+    @keyframes sealPulse {
+      0%, 100% {
+        box-shadow:
+          0 14px 30px rgba(20, 20, 20, 0.34),
+          0 0 0 0px rgba(201, 162, 39, 0.58),
+          inset 0 2px 6px rgba(255, 250, 224, 0.75);
+      }
+      50% {
+        box-shadow:
+          0 18px 36px rgba(201, 162, 39, 0.48),
+          0 0 0 15px rgba(201, 162, 39, 0),
+          inset 0 2px 6px rgba(255, 250, 224, 0.9);
+      }
+    }
+
+    /* ==========================================================================
+       ANIMAÇÕES DE HERO, EQUALIZADOR, BOTÃO LUXO E SCROLL REVEAL
+       ========================================================================== */
+    @keyframes kenBurns {
+      0% { transform: scale(1) translate3d(0, 0, 0); }
+      50% { transform: scale(1.09) translate3d(-1.2%, -1%, 0); }
+      100% { transform: scale(1) translate3d(0, 0, 0); }
+    }
+
+    .animate-ken-burns {
+      animation: kenBurns 22s ease-in-out infinite;
+    }
+
+    .reveal-up {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-up.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .music-bar {
+      width: 2.5px;
+      background-color: #E5C76B;
+      border-radius: 999px;
+      transition: height 0.2s ease;
+    }
+
+    .music-playing .music-bar:nth-child(1) { animation: soundWave 0.9s infinite ease-in-out; }
+    .music-playing .music-bar:nth-child(2) { animation: soundWave 0.65s infinite ease-in-out 0.2s; }
+    .music-playing .music-bar:nth-child(3) { animation: soundWave 1.05s infinite ease-in-out 0.1s; }
+    .music-playing .music-bar:nth-child(4) { animation: soundWave 0.75s infinite ease-in-out 0.3s; }
+
+    @keyframes soundWave {
+      0%, 100% { height: 5px; }
+      50% { height: 15px; }
+    }
+
+    .btn-luxury-gold {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #B58E1D 0%, #E5C76B 50%, #A98215 100%);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .btn-luxury-gold::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -60%;
+      width: 40%;
+      height: 200%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.5), transparent);
+      transform: rotate(25deg);
+      transition: left 0.65s ease;
+    }
+
+    .btn-luxury-gold:hover::after,
+    .btn-luxury-gold:active::after {
+      left: 130%;
+    }
+
+    .btn-luxury-gold:active {
+      transform: scale(0.98);
+    }
+
+    /* Moldura editorial Mobile-First centralizada no desktop */
+    .mobile-shell {
+      max-width: 480px;
+      margin: 0 auto;
+      min-height: 100vh;
+      position: relative;
+      box-shadow: 0 0 90px rgba(20, 20, 20, 0.22);
+    }
+
+    /* Cartão VIP com padrão de bilhete recortado */
+    .vip-ticket {
+      background: linear-gradient(145deg, #1A2E1A 0%, #101D10 100%);
+      position: relative;
+    }
+    .vip-ticket::before,
+    .vip-ticket::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      width: 22px;
+      height: 22px;
+      background-color: #FFFFFF;
+      border-radius: 9999px;
+      transform: translateY(-50%);
+    }
+    .vip-ticket::before { left: -11px; }
+    .vip-ticket::after { right: -11px; }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold/30 selection:text-charcoal">
+
+  <!-- Elemento de áudio real (alimentado via CONFIG_CASAMENTO.musicaUrl) -->
+  <audio id="bg-audio" loop preload="auto"></audio>
+
+  <!-- ========================================================================
+       1. TELA DE ABERTURA — ENVELOPE 3D INTERATIVO COM SELO DE CERA DOURADO
+       ======================================================================== -->
+  <div id="envelope-overlay" aria-label="Tela de abertura do convite">
+    <!-- Moldura dourada fina nas bordas da tela de abertura -->
+    <div class="fixed inset-3 sm:inset-5 border border-gold/30 rounded-3xl pointer-events-none"></div>
+
+    <!-- Cantoneiras Botânicas SVG -->
+    <svg class="fixed top-5 left-5 w-14 h-14 text-gold/55 pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
+      <path d="M4 44 C4 18, 18 4, 44 4" />
+      <path d="M12 34 C16 20, 24 14, 34 12" />
+      <circle cx="44" cy="4" r="2" fill="currentColor" />
+      <circle cx="4" cy="44" r="2" fill="currentColor" />
+    </svg>
+    <svg class="fixed bottom-5 right-5 w-14 h-14 text-gold/55 rotate-180 pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
+      <path d="M4 44 C4 18, 18 4, 44 4" />
+      <path d="M12 34 C16 20, 24 14, 34 12" />
+      <circle cx="44" cy="4" r="2" fill="currentColor" />
+      <circle cx="4" cy="44" r="2" fill="currentColor" />
+    </svg>
+
+    <!-- Emblema Alianças Entrelaçadas & Título -->
+    <div class="text-center mb-6 px-6 relative z-10">
+      <svg class="w-12 h-8 mx-auto text-gold mb-2" viewBox="0 0 64 40" fill="none" stroke="currentColor" stroke-width="1.8">
+        <circle cx="25" cy="22" r="12" />
+        <circle cx="39" cy="22" r="12" />
+        <path d="M32 6 L35 10 L32 13 L29 10 Z" fill="currentColor" stroke="none" />
+      </svg>
+      <p class="text-[10px] uppercase tracking-[0.34em] text-gold-dark font-semibold mb-1">Enlace Matrimonial</p>
+      <h1 class="font-serif text-3xl sm:text-4xl text-charcoal font-semibold tracking-wide">
+        <span data-cfg="noivoPrimeiroNome">Eliseu</span>
+        <span class="italic font-normal text-gold">&amp;</span>
+        <span data-cfg="noivaPrimeiroNome">Rabeca</span>
+      </h1>
+
+      <!-- Fita personalizada se o bot enviou o nome do convidado -->
+      <div id="envelope-vip-ribbon" class="hidden mt-2.5 inline-flex items-center gap-2 px-4 py-1 rounded-full bg-botanical text-gold-light text-[11px] tracking-wider shadow-sm">
+        <span>✦</span>
+        <span id="envelope-vip-text">Convite Especial</span>
+        <span>✦</span>
+      </div>
+    </div>
+
+    <!-- Palco 3D do Envelope -->
+    <div class="envelope-stage relative z-10">
+      <div class="envelope-body">
+        <!-- Aba Superior Articulada -->
+        <div class="envelope-top-flap">
+          <div class="envelope-top-flap-shape"></div>
+        </div>
+
+        <!-- Carta Interna que sobe ao abrir -->
+        <div class="envelope-letter">
+          <span data-cfg="dataCurta" class="text-[10px] uppercase tracking-[0.28em] text-gold-dark font-medium">10 . 10 . 2026</span>
+          <p class="font-serif text-2xl text-charcoal font-semibold mt-1">
+            <span data-cfg="inicialNoivo">E</span> &amp; <span data-cfg="inicialNoiva">R</span>
+          </p>
+          <div class="w-12 h-[1px] bg-gold/65 my-2"></div>
+          <p id="envelope-guest-preview" class="text-xs text-charcoal/80 font-normal">Celebrando o Amor Eterno</p>
+        </div>
+
+        <!-- Bolso Lateral e Inferior -->
+        <div class="envelope-pocket"></div>
+        <div class="envelope-bottom-flap"></div>
+
+        <!-- Selo de Cera Dourado Interativo -->
+        <button
+          id="open-envelope-btn"
+          type="button"
+          class="wax-seal-btn"
+          aria-label="Toque no brasão para abrir o convite"
+        >
+          <span class="font-serif text-ivory text-lg font-bold tracking-[0.14em] drop-shadow">
+            <span data-cfg="inicialNoivo">E</span><span class="mx-1 font-light opacity-90">|</span><span data-cfg="inicialNoiva">R</span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Instrução abaixo do Envelope -->
+    <div class="text-center mt-8 px-6 relative z-10">
+      <button
+        type="button"
+        onclick="openInvitation()"
+        class="group inline-flex flex-col items-center gap-2 focus:outline-none"
+      >
+        <span class="text-xs uppercase tracking-[0.25em] text-charcoal font-medium group-hover:text-gold-dark transition-colors">
+          Toque no brasão para abrir o convite
+        </span>
+        <span class="w-10 h-[1.5px] bg-gold transition-all duration-300 group-hover:w-20"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       CONTEÚDO PRINCIPAL — LAYOUT 100% MOBILE-FIRST VERTICAL
+       ======================================================================== -->
+  <main class="mobile-shell cotton-paper overflow-hidden">
+
+    <!-- Canvas sutil para partículas douradas flutuantes -->
+    <canvas id="gold-dust-canvas" class="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] h-full pointer-events-none z-30 opacity-65"></canvas>
+
+    <!-- Barra Fixa Superior Glassmorphic (Monograma + Partilha + Equalizador Áudio) -->
+    <header class="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] z-40 px-4 py-3 flex items-center justify-between pointer-events-none">
+      <div class="pointer-events-auto px-3 py-1.5 rounded-full bg-charcoal/65 backdrop-blur-md border border-gold/35 text-gold-light font-serif text-sm tracking-widest shadow-md">
+        <span data-cfg="inicialNoivo">E</span> <span class="opacity-60">|</span> <span data-cfg="inicialNoiva">R</span>
+      </div>
+
+      <div class="pointer-events-auto flex items-center gap-2">
+        <!-- Botão de Partilha WhatsApp -->
+        <button
+          type="button"
+          onclick="shareWhatsApp()"
+          aria-label="Partilhar convite no WhatsApp"
+          class="w-9 h-9 rounded-full bg-charcoal/70 backdrop-blur-md border border-gold/40 text-ivory flex items-center justify-center shadow-md hover:bg-botanical transition active:scale-95"
+          title="Partilhar no WhatsApp"
+        >
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.473 1.332 4.986L2 22l5.184-1.359a9.927 9.927 0 0 0 4.847 1.262h.004c5.515 0 9.969-4.454 9.969-9.969 0-2.663-1.037-5.167-2.92-7.05A9.903 9.903 0 0 0 12.031 2zm5.822 14.266c-.246.693-1.432 1.326-1.988 1.409-.51.076-1.154.108-1.863-.117-.431-.137-.984-.32-1.693-.626-2.98-1.287-4.926-4.287-5.075-4.486-.148-.199-1.212-1.612-1.212-3.075 0-1.463.766-2.182 1.038-2.48.272-.298.594-.372.792-.372.198 0 .396.002.569.01.183.009.428-.069.669.51.247.595.841 2.053.915 2.202.074.149.124.322.025.521-.099.198-.149.322-.297.496-.149.173-.313.387-.446.52-.149.149-.304.31-.13.608.173.297.77 1.27 1.653 2.057 1.136 1.013 2.094 1.327 2.391 1.476.297.148.47.124.644-.075.173-.198.742-.866.94-1.163.198-.298.396-.248.668-.149.272.099 1.732.817 2.029.966.297.149.495.223.569.347.074.124.074.718-.172 1.411z"/>
+          </svg>
+        </button>
+
+        <!-- Botão de Música Play/Pause com Equalizador -->
+        <button
+          id="music-toggle-btn"
+          type="button"
+          onclick="toggleMusic()"
+          aria-label="Ligar ou pausar música de fundo"
+          class="h-9 px-3.5 rounded-full bg-charcoal/70 backdrop-blur-md border border-gold/50 text-ivory flex items-center gap-2 shadow-md hover:bg-botanical transition active:scale-95"
+        >
+          <div id="music-bars" class="flex items-end gap-[2.5px] h-4">
+            <span class="music-bar h-2"></span>
+            <span class="music-bar h-3.5"></span>
+            <span class="music-bar h-1.5"></span>
+            <span class="music-bar h-3"></span>
+          </div>
+          <span id="music-label" class="text-[10px] uppercase tracking-[0.18em] font-medium">Música</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ======================================================================
+         2. SECÇÃO BEM-VINDO (HERO FULLSCREEN EDITORIAL COM CANTONEIRAS DOURADAS)
+         ====================================================================== -->
+    <section class="relative h-[95vh] min-h-[640px] w-full overflow-hidden flex flex-col justify-between">
+      <!-- Imagem de Fundo com efeito Ken Burns -->
+      <img
+        id="hero-bg-img"
+        src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?auto=format&fit=crop&w=1080&q=85"
+        onerror="this.src='https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1080&q=85'"
+        alt="Casamento"
+        class="absolute inset-0 w-full h-full object-cover object-center animate-ken-burns"
+      />
+
+      <!-- Overlays Gradientes Luxuosos -->
+      <div class="absolute inset-0 bg-gradient-to-b from-charcoal/65 via-charcoal/20 to-charcoal/95"></div>
+      <div class="absolute inset-0 bg-gradient-to-tr from-botanical/50 via-transparent to-gold/20"></div>
+
+      <!-- Moldura Interna Dourada Editorial -->
+      <div class="absolute inset-4 top-16 bottom-6 border border-gold/30 rounded-3xl pointer-events-none z-10"></div>
+
+      <!-- Topo do Hero -->
+      <div class="relative z-10 pt-20 px-6 text-center">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-charcoal/45 backdrop-blur-md border border-gold/35 text-[10px] uppercase tracking-[0.32em] text-gold-light font-medium">
+          Nosso Casamento
+        </span>
+      </div>
+
+      <!-- Conteúdo Inferior do Hero -->
+      <div class="relative z-10 px-7 pb-11 text-center text-ivory">
+        <!-- Cartão de Boas-Vindas Personalizado (Bot WhatsApp) -->
+        <div class="inline-block px-5 py-3 rounded-2xl bg-charcoal/50 backdrop-blur-md border border-gold/45 mb-5 shadow-luxury">
+          <p id="welcome-guest-heading" class="text-xs uppercase tracking-[0.2em] text-gold-light font-medium">
+            Bem-vindo(a), Convidado(a) Especial
+          </p>
+          <p id="welcome-guest-seats" class="hidden text-[11px] text-ivory/90 font-light tracking-wide mt-1"></p>
+        </div>
+
+        <h2 class="font-serif text-5xl sm:text-6xl font-semibold tracking-tight leading-none text-ivory drop-shadow-md">
+          <span data-cfg="noivoPrimeiroNome">Eliseu</span>
+          <span class="italic font-normal text-gold-light">&amp;</span>
+          <span data-cfg="noivaPrimeiroNome">Rabeca</span>
+        </h2>
+
+        <div class="flex items-center justify-center gap-3 my-4">
+          <span class="w-10 h-[1px] bg-gold/75"></span>
+          <span data-cfg="dataExtensoHero" class="text-xs uppercase tracking-[0.28em] text-gold-light font-medium">
+            Sábado • 10 Outubro 2026
+          </span>
+          <span class="w-10 h-[1px] bg-gold/75"></span>
+        </div>
+
+        <p data-cfg="cidadePais" class="text-xs text-ivory/85 tracking-[0.2em] uppercase font-light mb-7">
+          Maputo • Moçambique
+        </p>
+
+        <!-- Indicador de Scroll -->
+        <a href="#os-noivos" class="inline-flex flex-col items-center gap-1.5 text-ivory/85 hover:text-gold-light transition">
+          <span class="text-[10px] uppercase tracking-[0.26em]">Deslize para explorar</span>
+          <svg class="w-4 h-4 animate-bounce text-gold-light" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. SECÇÃO OS NOIVOS, VERSÍCULO & PORTA-RETRATOS EM ARCO
+         ====================================================================== -->
+    <section id="os-noivos" class="px-6 py-16 relative">
+      <div class="text-center reveal-up">
+        <!-- Brasão Monumental com Alianças SVG -->
+        <div class="relative inline-flex flex-col items-center justify-center w-24 h-24 rounded-full border border-gold/45 bg-white shadow-luxury mb-4">
+          <svg class="w-7 h-5 text-gold mb-0.5" viewBox="0 0 64 40" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="25" cy="22" r="11" />
+            <circle cx="39" cy="22" r="11" />
+          </svg>
+          <span class="font-serif text-2xl font-bold gold-foil-text tracking-wider leading-none">
+            <span data-cfg="inicialNoivo">E</span> &amp; <span data-cfg="inicialNoiva">R</span>
+          </span>
+        </div>
+
+        <p class="text-[11px] uppercase tracking-[0.32em] text-botanical/75 font-semibold">Os Noivos</p>
+        <h2 class="font-serif text-4xl text-charcoal font-semibold mt-1.5 leading-tight">
+          <span data-cfg="noivoNomeCompleto">Eliseu Machava</span> <br />
+          <span class="italic font-normal text-gold text-3xl">&amp;</span> <br />
+          <span data-cfg="noivaNomeCompleto">Rabeca Machava</span>
+        </h2>
+
+        <!-- Divisor Botânico SVG -->
+        <svg class="w-36 h-6 mx-auto text-gold mt-4" viewBox="0 0 160 24" fill="none" stroke="currentColor" stroke-width="1.2">
+          <line x1="8" y1="12" x2="64" y2="12" stroke-opacity="0.55" />
+          <line x1="96" y1="12" x2="152" y2="12" stroke-opacity="0.55" />
+          <path d="M80 4 C84 9, 84 15, 80 20 C76 15, 76 9, 80 4 Z" fill="currentColor" fill-opacity="0.25" />
+          <path d="M70 12 C74 8, 78 8, 80 12 C78 16, 74 16, 70 12 Z" />
+          <path d="M90 12 C86 8, 82 8, 80 12 C82 16, 86 16, 90 12 Z" />
+        </svg>
+      </div>
+
+      <!-- Versículo em Destaque com Filigrana nos Cantos -->
+      <div class="mt-8 p-7 rounded-3xl bg-white/95 border border-gold/40 shadow-luxury text-center relative reveal-up">
+        <span class="absolute top-3 left-3 w-4 h-4 border-t border-l border-gold/70 rounded-tl-md"></span>
+        <span class="absolute top-3 right-3 w-4 h-4 border-t border-r border-gold/70 rounded-tr-md"></span>
+        <span class="absolute bottom-3 left-3 w-4 h-4 border-b border-l border-gold/70 rounded-bl-md"></span>
+        <span class="absolute bottom-3 right-3 w-4 h-4 border-b border-r border-gold/70 rounded-br-md"></span>
+
+        <svg class="w-6 h-6 mx-auto text-gold mb-2 opacity-90" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+        </svg>
+        <blockquote data-cfg="versiculoTexto" class="font-serif italic text-xl sm:text-2xl leading-relaxed text-charcoal">
+          “Acima de tudo, revistam-se do amor, que é o elo perfeito.”
+        </blockquote>
+        <cite data-cfg="versiculoRef" class="block not-italic text-[11px] uppercase tracking-[0.26em] text-gold-dark font-semibold mt-3">
+          — Colossenses 3:14
+        </cite>
+      </div>
+
+      <!-- 3 Fotos Editoriais em Moldura Arco -->
+      <div class="mt-10 grid grid-cols-12 gap-3 reveal-up">
+        <div class="col-span-7 rounded-t-full rounded-b-2xl overflow-hidden shadow-luxury border-2 border-gold/40 aspect-[3/4] relative group">
+          <img
+            id="couple-photo-1"
+            src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=800&q=85"
+            onerror="this.src='https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=85'"
+            alt="Retrato do Casal 1"
+            class="w-full h-full object-cover transition duration-700 group-hover:scale-105"
+          />
+        </div>
+
+        <div class="col-span-5 flex flex-col gap-3">
+          <div class="rounded-2xl overflow-hidden shadow-md border border-gold/35 flex-1 relative group">
+            <img
+              id="couple-photo-2"
+              src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&w=600&q=85"
+              onerror="this.src='https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=600&q=85'"
+              alt="Retrato do Casal 2"
+              class="w-full h-full object-cover transition duration-700 group-hover:scale-105"
+            />
+          </div>
+          <div class="rounded-2xl overflow-hidden shadow-md border border-gold/35 flex-1 relative group">
+            <img
+              id="couple-photo-3"
+              src="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=600&q=85"
+              onerror="this.src='https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=600&q=85'"
+              alt="Retrato do Casal 3"
+              class="w-full h-full object-cover transition duration-700 group-hover:scale-105"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. NOSSA HISTÓRIA — LINHA DO TEMPO ILUSTRADA
+         ====================================================================== -->
+    <section class="px-6 py-14 bg-white/80 border-y border-gold/25">
+      <div class="text-center mb-10 reveal-up">
+        <span class="text-[11px] uppercase tracking-[0.28em] text-gold-dark font-semibold">Capítulos de Amor</span>
+        <h3 class="font-serif text-3xl sm:text-4xl text-charcoal font-semibold mt-1">Nossa História</h3>
+        <div class="w-12 h-[1.5px] bg-gold mx-auto mt-3"></div>
+      </div>
+
+      <div id="story-timeline" class="relative space-y-6 reveal-up">
+        <!-- Preenchido via JS a partir de CONFIG_CASAMENTO.historia -->
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. O CONVITE & DECLARAÇÕES DOS NOIVOS
+         ====================================================================== -->
+    <section class="px-6 py-16 bg-botanical text-ivory relative overflow-hidden">
+      <!-- Moldura Interna Dourada Dupla -->
+      <div class="absolute inset-4 border border-gold/25 rounded-3xl pointer-events-none"></div>
+      <div class="absolute inset-5 border border-gold/15 rounded-[20px] pointer-events-none"></div>
+
+      <div class="relative z-10 text-center reveal-up px-2">
+        <span class="text-[10px] uppercase tracking-[0.34em] text-gold-light font-medium">
+          O Nosso Convite
+        </span>
+        <h3 class="font-serif text-3xl sm:text-4xl text-ivory font-semibold mt-2">
+          Celebre Connosco Este Dia Único
+        </h3>
+
+        <div class="flex items-center justify-center gap-3 my-5">
+          <span class="w-12 h-[1px] bg-gold/60"></span>
+          <span class="text-gold-light text-xs">✦</span>
+          <span class="w-12 h-[1px] bg-gold/60"></span>
+        </div>
+
+        <p data-cfg="textoConvite" class="font-serif text-xl sm:text-2xl leading-relaxed text-ivory/95 font-normal">
+          “Com a bênção de Deus e de seus pais, temos a honra de convidá-lo(a) para a celebração do nosso enlace matrimonial.”
+        </p>
+
+        <!-- Botões Declaração da Noiva & Declaração do Noivo -->
+        <div class="mt-9 grid grid-cols-2 gap-3">
+          <button
+            type="button"
+            onclick="openDeclaration('noiva')"
+            class="py-4 px-3 rounded-2xl bg-ivory/10 hover:bg-ivory/15 border border-gold/55 text-ivory transition flex flex-col items-center justify-center gap-1.5 shadow-md active:scale-95"
+          >
+            <svg class="w-5 h-5 text-gold-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+            </svg>
+            <span class="text-xs font-medium tracking-wide">Declaração da Noiva</span>
+          </button>
+
+          <button
+            type="button"
+            onclick="openDeclaration('noivo')"
+            class="py-4 px-3 rounded-2xl bg-ivory/10 hover:bg-ivory/15 border border-gold/55 text-ivory transition flex flex-col items-center justify-center gap-1.5 shadow-md active:scale-95"
+          >
+            <svg class="w-5 h-5 text-gold-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+            </svg>
+            <span class="text-xs font-medium tracking-wide">Declaração do Noivo</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. PROGRAMA & MINI-CALENDÁRIO ILUSTRADO + GUARDAR NA AGENDA (.ICS)
+         ====================================================================== -->
+    <section class="px-6 py-16">
+      <div class="text-center mb-8 reveal-up">
+        <span class="text-[11px] uppercase tracking-[0.28em] text-gold-dark font-semibold">
+          Itinerário do Grande Dia
+        </span>
+        <h3 data-cfg="dataTituloPrograma" class="font-serif text-3xl sm:text-4xl text-charcoal font-semibold mt-1">
+          Sábado, 10 Out 2026
+        </h3>
+        <div class="w-12 h-[1.5px] bg-gold mx-auto mt-3"></div>
+      </div>
+
+      <!-- Mini-Calendário Editorial Outubro 2026 -->
+      <div class="mb-9 bg-white rounded-3xl p-5 border border-gold/35 shadow-luxury reveal-up">
+        <div class="flex items-center justify-between border-b border-gold/20 pb-3 mb-3">
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.25em] text-gold-dark font-semibold">Reserve a Data</p>
+            <h4 class="font-serif text-2xl text-charcoal font-semibold">Outubro 2026</h4>
+          </div>
+          <button
+            type="button"
+            onclick="downloadCalendarICS()"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-botanical text-ivory text-[11px] font-medium tracking-wider hover:bg-botanical-light transition active:scale-95 shadow-sm"
+          >
+            <svg class="w-3.5 h-3.5 text-gold-light" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+            Guardar Data
+          </button>
+        </div>
+
+        <!-- Dias da Semana -->
+        <div class="grid grid-cols-7 text-center text-[10px] uppercase tracking-wider text-charcoal/50 font-semibold mb-2">
+          <span>Dom</span><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span class="text-gold-dark">Sáb</span>
+        </div>
+
+        <!-- Grelha do Mês (Outubro 2026 começa numa Quinta-feira) -->
+        <div class="grid grid-cols-7 gap-y-1.5 text-center text-xs text-charcoal/75">
+          <span></span><span></span><span></span><span></span>
+          <span>1</span><span>2</span><span>3</span>
+          <span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span>
+          <!-- Dia 10 em Destaque Dourado -->
+          <span class="relative flex items-center justify-center font-bold text-white">
+            <span class="w-8 h-8 rounded-full gold-metallic-bg flex items-center justify-center shadow-gold ring-2 ring-gold/40">10</span>
+          </span>
+          <span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span>
+          <span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span>
+          <span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span>
+        </div>
+      </div>
+
+      <!-- Linha do Tempo com 3 Cartões de Eventos -->
+      <div id="program-cards" class="relative space-y-5">
+        <!-- Preenchido dinamicamente via CONFIG_CASAMENTO.programa -->
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. CONFIRMAR PRESENÇA (RSVP) + CARTÃO DE ACESSO VIP DIGITAL
+         ====================================================================== -->
+    <section class="px-6 py-14 bg-gold-pale/60 border-y border-gold/25">
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-gold/45 shadow-luxury reveal-up">
+        <div class="text-center mb-6">
+          <span class="text-[10px] uppercase tracking-[0.3em] text-botanical font-semibold">R.S.V.P.</span>
+          <h3 class="font-serif text-3xl text-charcoal font-semibold mt-1">Confirmar Presença</h3>
+          <p data-cfg="prazoRsvp" class="text-xs text-charcoal/70 mt-1">Por favor, confirme a sua presença até 20 de Setembro de 2026</p>
+        </div>
+
+        <!-- Formulário RSVP -->
+        <form id="rsvp-form" class="space-y-4">
+          <div>
+            <label for="guest-name" class="block text-xs uppercase tracking-wider text-charcoal/80 font-medium mb-1.5">
+              Seu Nome Completo *
+            </label>
+            <input
+              id="guest-name"
+              type="text"
+              required
+              placeholder="Ex: Maria Helena Sitoe"
+              class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/40 text-sm text-charcoal placeholder:text-charcoal/40 focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition"
+            />
+          </div>
+
+          <div>
+            <span class="block text-xs uppercase tracking-wider text-charcoal/80 font-medium mb-1.5">
+              Vai comparecer? *
+            </span>
+            <div class="grid grid-cols-2 gap-3">
+              <label class="cursor-pointer">
+                <input type="radio" name="attendance" value="Sim" checked class="peer sr-only" />
+                <div class="py-3 px-3 rounded-xl border border-gold/40 bg-ivory text-center text-xs font-medium text-charcoal peer-checked:bg-botanical peer-checked:text-ivory peer-checked:border-botanical transition">
+                  ✓ Sim, estarei lá
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="attendance" value="Não" class="peer sr-only" />
+                <div class="py-3 px-3 rounded-xl border border-gold/40 bg-ivory text-center text-xs font-medium text-charcoal peer-checked:bg-charcoal peer-checked:text-ivory peer-checked:border-charcoal transition">
+                  ✕ Não poderei ir
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div id="seats-selector-group">
+            <label for="guest-seats-select" class="block text-xs uppercase tracking-wider text-charcoal/80 font-medium mb-1.5">
+              Lugares Confirmados
+            </label>
+            <select
+              id="guest-seats-select"
+              class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/40 text-sm text-charcoal focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition"
+            >
+              <option value="1">1 Lugar (Individual)</option>
+              <option value="2">2 Lugares (Casal)</option>
+              <option value="3">3 Lugares</option>
+              <option value="4">4 Lugares</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="guest-message" class="block text-xs uppercase tracking-wider text-charcoal/80 font-medium mb-1.5">
+              Mensagem aos Noivos
+            </label>
+            <textarea
+              id="guest-message"
+              rows="3"
+              placeholder="Deixe uma bênção ou mensagem especial para os noivos..."
+              class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/40 text-sm text-charcoal placeholder:text-charcoal/40 focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition resize-none"
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full py-3.5 px-6 rounded-xl btn-luxury-gold text-white font-semibold text-xs tracking-[0.22em] uppercase shadow-gold"
+          >
+            Confirmar Presença
+          </button>
+        </form>
+
+        <!-- Estado de Confirmação Enviada + Cartão VIP Digital -->
+        <div id="rsvp-success" class="hidden text-center pt-2 space-y-4">
+          <div class="w-12 h-12 rounded-full bg-botanical text-gold-light flex items-center justify-center mx-auto shadow-md">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+          </div>
+          <h4 class="font-serif text-2xl text-charcoal font-semibold">
+            Obrigado! A sua presença foi confirmada.
+          </h4>
+          <p id="rsvp-summary-text" class="text-xs text-charcoal/75 leading-relaxed"></p>
+
+          <!-- Cartão de Acesso VIP Digital (para o convidado guardar) -->
+          <div id="vip-pass-card" class="vip-ticket rounded-2xl p-5 text-ivory border border-gold/60 shadow-luxury text-left mt-3">
+            <div class="flex items-center justify-between border-b border-gold/30 pb-3">
+              <div>
+                <span class="text-[9px] uppercase tracking-[0.28em] text-gold-light block">Passe de Acesso Oficial</span>
+                <p class="font-serif text-xl font-semibold text-ivory">
+                  <span data-cfg="noivoPrimeiroNome">Eliseu</span> &amp; <span data-cfg="noivaPrimeiroNome">Rabeca</span>
+                </p>
+              </div>
+              <div class="w-10 h-10 rounded-full border border-gold/60 flex items-center justify-center font-serif text-sm font-bold text-gold-light">
+                <span data-cfg="inicialNoivo">E</span>|<span data-cfg="inicialNoiva">R</span>
+              </div>
+            </div>
+
+            <div class="py-3 grid grid-cols-2 gap-3 text-xs">
+              <div>
+                <span class="text-[9px] uppercase tracking-widest text-ivory/60 block">Convidado(a)</span>
+                <strong id="vip-pass-name" class="font-medium text-gold-light text-sm">Convidado Especial</strong>
+              </div>
+              <div class="text-right">
+                <span class="text-[9px] uppercase tracking-widest text-ivory/60 block">Lugares</span>
+                <strong id="vip-pass-seats" class="font-medium text-ivory text-sm">1 Lugar</strong>
+              </div>
+              <div>
+                <span class="text-[9px] uppercase tracking-widest text-ivory/60 block">Data</span>
+                <span data-cfg="dataCurta" class="text-ivory/90">10 . 10 . 2026</span>
+              </div>
+              <div class="text-right">
+                <span class="text-[9px] uppercase tracking-widest text-ivory/60 block">Código</span>
+                <span id="vip-pass-code" class="font-mono text-gold-light text-[11px]">#ER-2026</span>
+              </div>
+            </div>
+
+            <p class="text-[10px] text-center text-ivory/65 border-t border-gold/25 pt-2.5">
+              Tire uma captura de ecrã (print) deste cartão para apresentar na recepção.
+            </p>
+          </div>
+
+          <button
+            type="button"
+            onclick="resetRsvp()"
+            class="mt-2 inline-block text-xs uppercase tracking-widest text-gold-dark underline underline-offset-4"
+          >
+            Editar resposta
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         8. CARINHO & MIMOS (MENSAGEM PURA E ELEGANTE)
+         ====================================================================== -->
+    <section class="px-6 py-16 text-center reveal-up">
+      <!-- Coroa Botânica Dourada Ilustrada -->
+      <svg class="w-16 h-16 mx-auto text-gold mb-3" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.3">
+        <path d="M32 54 C16 50, 10 34, 16 18 C20 10, 26 8, 28 8" />
+        <path d="M32 54 C48 50, 54 34, 48 18 C44 10, 38 8, 36 8" />
+        <path d="M32 24 C29 20, 23 20, 23 25 C23 30, 32 35, 32 35 C32 35, 41 30, 41 25 C41 20, 35 20, 32 24 Z" fill="currentColor" fill-opacity="0.18" />
+      </svg>
+
+      <span class="text-[11px] uppercase tracking-[0.28em] text-gold-dark font-semibold">Mimos &amp; Carinho</span>
+      <h3 class="font-serif text-3xl text-charcoal font-semibold mt-1">Carinho &amp; Mimos</h3>
+
+      <div class="flex items-center justify-center gap-3 my-4">
+        <span class="w-10 h-[1px] bg-gold/60"></span>
+        <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+        <span class="w-10 h-[1px] bg-gold/60"></span>
+      </div>
+
+      <p class="font-serif italic text-2xl text-charcoal/90 leading-relaxed max-w-xs mx-auto">
+        “A vossa presença já é o nosso maior presente.”
+      </p>
+    </section>
+
+    <!-- ======================================================================
+         9. DRESS CODE & PALETA DE CORES SUGERIDAS
+         ====================================================================== -->
+    <section class="px-6 py-14 bg-white border-y border-gold/25 reveal-up">
+      <div class="text-center">
+        <!-- Ícone Ilustrado Vestido & Smoking -->
+        <svg class="w-12 h-12 mx-auto text-gold-dark mb-2" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+          <path d="M16 10 L20 16 L14 38 L26 38 L20 16 L24 10" />
+          <path d="M29 12 L34 12 L37 22 L35 38 L28 38 L26 22 Z" />
+        </svg>
+
+        <span class="text-[11px] uppercase tracking-[0.28em] text-gold-dark font-semibold">Traje Formal</span>
+        <h3 class="font-serif text-3xl text-charcoal font-semibold mt-1">Dress Code</h3>
+        <p class="font-serif italic text-xl text-charcoal/90 mt-2">
+          “Esteja deslumbrante para celebrar connosco.”
+        </p>
+
+        <div class="mt-4 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gold-pale/85 border border-gold/45 text-xs text-charcoal font-medium">
+          <span class="w-2 h-2 rounded-full bg-gold-dark"></span>
+          Pedimos que evite a cor branca.
+        </div>
+
+        <p class="text-[11px] uppercase tracking-[0.22em] text-charcoal/60 mt-7 mb-4">
+          Paleta de Cores Sugeridas
+        </p>
+
+        <div class="flex items-center justify-center gap-4 flex-wrap">
+          <div class="flex flex-col items-center gap-1.5">
+            <span class="w-11 h-11 rounded-full bg-[#1A2E1A] ring-2 ring-offset-2 ring-gold/45 shadow-md"></span>
+            <span class="text-[10px] text-charcoal/75 font-medium">Verde Oliva</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5">
+            <span class="w-11 h-11 rounded-full bg-[#C9A227] ring-2 ring-offset-2 ring-gold/45 shadow-md"></span>
+            <span class="text-[10px] text-charcoal/75 font-medium">Dourado</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5">
+            <span class="w-11 h-11 rounded-full bg-[#B66E4E] ring-2 ring-offset-2 ring-gold/45 shadow-md"></span>
+            <span class="text-[10px] text-charcoal/75 font-medium">Terracota</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5">
+            <span class="w-11 h-11 rounded-full bg-[#D9C6AC] ring-2 ring-offset-2 ring-gold/45 shadow-md"></span>
+            <span class="text-[10px] text-charcoal/75 font-medium">Champagne</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5">
+            <span class="w-11 h-11 rounded-full bg-[#141414] ring-2 ring-offset-2 ring-gold/45 shadow-md"></span>
+            <span class="text-[10px] text-charcoal/75 font-medium">Preto</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         10. GALERIA DE MOMENTOS (9 FOTOS + 1 VÍDEO EM TELA CHEIA)
+         ====================================================================== -->
+    <section class="px-6 py-16">
+      <div class="text-center mb-8 reveal-up">
+        <span class="text-[11px] uppercase tracking-[0.28em] text-gold-dark font-semibold">Nossa História</span>
+        <h3 class="font-serif text-3xl text-charcoal font-semibold mt-1">Galeria de Momentos</h3>
+        <p class="text-xs text-charcoal/65 mt-1">Toque numa fotografia ou no vídeo para ampliar</p>
+      </div>
+
+      <!-- Grelha de 9 Fotos -->
+      <div id="gallery-grid" class="grid grid-cols-3 gap-2.5 reveal-up"></div>
+
+      <!-- Destaque 1 Vídeo Pré-Wedding -->
+      <div class="mt-4 reveal-up">
+        <button
+          type="button"
+          onclick="openLightbox(9)"
+          class="w-full relative rounded-2xl overflow-hidden aspect-video border border-gold/45 shadow-luxury group text-left"
+        >
+          <img
+            id="video-poster-img"
+            src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85"
+            alt="Filme Pré-Wedding"
+            class="w-full h-full object-cover transition duration-700 group-hover:scale-105"
+          />
+          <div class="absolute inset-0 bg-charcoal/45 group-hover:bg-charcoal/35 transition flex flex-col items-center justify-center p-4 text-center">
+            <div class="w-14 h-14 rounded-full gold-metallic-bg text-white flex items-center justify-center shadow-gold group-hover:scale-110 transition">
+              <svg class="w-6 h-6 ml-0.5 fill-current" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </div>
+            <span class="mt-2.5 text-xs uppercase tracking-[0.22em] text-ivory font-medium">
+              Assistir Filme Pré-Wedding
+            </span>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         11. CONTAGEM REGRESSIVA AO VIVO
+         ====================================================================== -->
+    <section class="px-6 py-16 bg-botanical text-ivory relative overflow-hidden">
+      <div class="absolute inset-3 border border-gold/25 rounded-3xl pointer-events-none"></div>
+
+      <div class="text-center reveal-up relative z-10">
+        <span class="text-[10px] uppercase tracking-[0.32em] text-gold-light font-medium">
+          Contagem Regressiva
+        </span>
+        <h3 class="font-serif text-3xl text-ivory font-semibold mt-1">
+          Falta Pouco Para o “Sim”
+        </h3>
+        <p data-cfg="dataHoraLegenda" class="text-xs text-ivory/75 mt-1">10 de Outubro de 2026 • 09H30</p>
+
+        <div class="mt-8 grid grid-cols-4 gap-2.5">
+          <div class="rounded-2xl bg-ivory/10 backdrop-blur-sm border border-gold/45 py-4 px-2">
+            <span id="cd-days" class="block font-serif text-3xl sm:text-4xl font-bold text-gold-light">00</span>
+            <span class="text-[10px] uppercase tracking-widest text-ivory/80 mt-1 block">Dias</span>
+          </div>
+          <div class="rounded-2xl bg-ivory/10 backdrop-blur-sm border border-gold/45 py-4 px-2">
+            <span id="cd-hours" class="block font-serif text-3xl sm:text-4xl font-bold text-gold-light">00</span>
+            <span class="text-[10px] uppercase tracking-widest text-ivory/80 mt-1 block">Horas</span>
+          </div>
+          <div class="rounded-2xl bg-ivory/10 backdrop-blur-sm border border-gold/45 py-4 px-2">
+            <span id="cd-mins" class="block font-serif text-3xl sm:text-4xl font-bold text-gold-light">00</span>
+            <span class="text-[10px] uppercase tracking-widest text-ivory/80 mt-1 block">Min</span>
+          </div>
+          <div class="rounded-2xl bg-ivory/10 backdrop-blur-sm border border-gold/45 py-4 px-2">
+            <span id="cd-secs" class="block font-serif text-3xl sm:text-4xl font-bold text-gold-light">00</span>
+            <span class="text-[10px] uppercase tracking-widest text-ivory/80 mt-1 block">Seg</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         12. SECÇÃO FINAL & ASSINATURA
+         ====================================================================== -->
+    <section class="px-6 pt-16 pb-12 text-center reveal-up">
+      <div class="w-44 h-56 mx-auto rounded-t-full rounded-b-2xl overflow-hidden border-2 border-gold shadow-luxury mb-7">
+        <img
+          id="final-portrait-img"
+          src="https://images.unsplash.com/photo-1544078751-58fee2d8a03b?auto=format&fit=crop&w=700&q=85"
+          onerror="this.src='https://images.unsplash.com/photo-1606216794074-735e91aa2c92?auto=format&fit=crop&w=700&q=85'"
+          alt="Retrato Final"
+          class="w-full h-full object-cover"
+        />
+      </div>
+
+      <p class="text-xs uppercase tracking-[0.26em] text-gold-dark font-semibold">
+        Só mais alguns dias...
+      </p>
+      <h3 class="font-serif text-3xl text-charcoal font-semibold mt-2">
+        Estamos ansiosos por celebrar convosco
+      </h3>
+
+      <div class="w-12 h-[1px] bg-gold mx-auto my-5"></div>
+
+      <p class="font-serif italic text-3xl gold-foil-text font-semibold">
+        Com Amor, <span data-cfg="inicialNoivo">E</span> &amp; <span data-cfg="inicialNoiva">R</span>
+      </p>
+
+      <div class="mt-8">
+        <button
+          type="button"
+          onclick="shareWhatsApp()"
+          class="inline-flex items-center justify-center gap-2.5 px-6 py-3 rounded-full bg-botanical text-ivory text-xs uppercase tracking-widest font-medium shadow-md hover:bg-botanical-light transition active:scale-95"
+        >
+          <svg class="w-4 h-4 fill-current text-gold-light" viewBox="0 0 24 24">
+            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.473 1.332 4.986L2 22l5.184-1.359a9.927 9.927 0 0 0 4.847 1.262h.004c5.515 0 9.969-4.454 9.969-9.969 0-2.663-1.037-5.167-2.92-7.05A9.903 9.903 0 0 0 12.031 2zm5.822 14.266c-.246.693-1.432 1.326-1.988 1.409-.51.076-1.154.108-1.863-.117-.431-.137-.984-.32-1.693-.626-2.98-1.287-4.926-4.287-5.075-4.486-.148-.199-1.212-1.612-1.212-3.075 0-1.463.766-2.182 1.038-2.48.272-.298.594-.372.792-.372.198 0 .396.002.569.01.183.009.428-.069.669.51.247.595.841 2.053.915 2.202.074.149.124.322.025.521-.099.198-.149.322-.297.496-.149.173-.313.387-.446.52-.149.149-.304.31-.13.608.173.297.77 1.27 1.653 2.057 1.136 1.013 2.094 1.327 2.391 1.476.297.148.47.124.644-.075.173-.198.742-.866.94-1.163.198-.298.396-.248.668-.149.272.099 1.732.817 2.029.966.297.149.495.223.569.347.074.124.074.718-.172 1.411z"/>
+          </svg>
+          Partilhar Convite no WhatsApp
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         13. RODAPÉ & PAINEL DE CONTACTO LDNCREATIVE
+         ====================================================================== -->
+    <footer class="px-5 pb-10 pt-4">
+      <div class="rounded-3xl bg-charcoal text-ivory p-6 border border-gold/45 shadow-luxury text-center">
+        <span class="inline-block px-3 py-0.5 rounded-full bg-gold/20 text-gold-light text-[10px] uppercase tracking-[0.22em] font-medium mb-2.5">
+          LDNcreative • Convites Digitais Exclusivos
+        </span>
+        <h4 class="font-serif text-2xl text-ivory font-semibold">
+          Gostou deste convite digital?
+        </h4>
+        <p class="text-xs text-ivory/75 mt-1.5 leading-relaxed max-w-xs mx-auto">
+          Transforme o seu casamento ou evento especial numa experiência inesquecível com um convite exclusivo e personalizado.
+        </p>
+        <a
+          id="ldncreative-cta-link"
+          href="https://wa.me/?text=Ol%C3%A1%20LDNcreative!%20Vi%20o%20convite%20digital%20e%20gostaria%20de%20criar%20um%20convite%20exclusivo%20como%20este%20para%20o%20meu%20evento."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mt-4 inline-flex items-center justify-center gap-2 w-full py-3.5 px-4 rounded-xl btn-luxury-gold text-white text-xs font-semibold uppercase tracking-widest shadow-gold"
+        >
+          Quero um Convite Igual
+        </a>
+      </div>
+
+      <div class="text-center mt-6">
+        <p class="text-[11px] uppercase tracking-[0.22em] text-charcoal/65 font-medium">
+          Um produto exclusivo <strong class="text-charcoal font-semibold">LDNcreative</strong>
+        </p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ========================================================================
+       MODAL: DECLARAÇÕES DOS NOIVOS
+       ======================================================================== -->
+  <div id="declaration-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-5 bg-charcoal/75 backdrop-blur-sm">
+    <div class="bg-ivory w-full max-w-sm rounded-3xl p-6 border border-gold/55 shadow-2xl relative">
+      <button
+        type="button"
+        onclick="closeModal('declaration-modal')"
+        aria-label="Fechar janela"
+        class="absolute top-4 right-4 w-8 h-8 rounded-full bg-gold-pale text-charcoal flex items-center justify-center hover:bg-gold hover:text-white transition"
+      >
+        ✕
+      </button>
+
+      <div class="text-center">
+        <div class="w-16 h-16 rounded-full overflow-hidden border-2 border-gold mx-auto mb-3 shadow-md">
+          <img id="decl-avatar" src="" alt="Retrato" class="w-full h-full object-cover" />
+        </div>
+        <span id="decl-badge" class="text-[10px] uppercase tracking-[0.28em] text-gold-dark font-semibold"></span>
+        <h4 id="decl-title" class="font-serif text-3xl text-charcoal font-semibold mt-1"></h4>
+        <div class="w-10 h-[1px] bg-gold mx-auto my-4"></div>
+        <p id="decl-body" class="font-serif italic text-lg leading-relaxed text-charcoal/90"></p>
+        <p id="decl-sign" class="mt-5 font-serif text-xl font-semibold text-botanical"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       LIGHTBOX EM TELA CHEIA PARA GALERIA (9 FOTOS + 1 VÍDEO REAL)
+       ======================================================================== -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden flex-col items-center justify-between bg-charcoal/95 backdrop-blur-md p-4">
+    <div class="w-full max-w-[480px] flex items-center justify-between text-ivory pt-2">
+      <span id="lightbox-counter" class="text-xs uppercase tracking-[0.24em] text-gold-light">1 / 10</span>
+      <button
+        type="button"
+        onclick="closeModal('lightbox-modal')"
+        aria-label="Fechar galeria"
+        class="w-9 h-9 rounded-full bg-white/10 text-ivory flex items-center justify-center hover:bg-gold transition"
+      >
+        ✕
+      </button>
+    </div>
+
+    <div class="w-full max-w-[480px] flex-1 flex items-center justify-center my-4 overflow-hidden">
+      <div id="lightbox-media-container" class="w-full rounded-2xl overflow-hidden border border-gold/30 shadow-2xl bg-black flex items-center justify-center"></div>
+    </div>
+
+    <div class="w-full max-w-[480px] flex items-center justify-between pb-3 text-ivory">
+      <button
+        type="button"
+        onclick="navigateLightbox(-1)"
+        class="px-4 py-2 rounded-full bg-white/10 hover:bg-gold/80 text-xs uppercase tracking-widest transition"
+      >
+        ← Anterior
+      </button>
+      <span id="lightbox-caption" class="text-xs text-ivory/75 font-serif italic text-center px-2">Eliseu &amp; Rabeca</span>
+      <button
+        type="button"
+        onclick="navigateLightbox(1)"
+        class="px-4 py-2 rounded-full bg-white/10 hover:bg-gold/80 text-xs uppercase tracking-widest transition"
+      >
+        Próxima →
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       SCRIPT INTERATIVO COM CONFIGURAÇÃO CENTRALIZADA PARA VS CODE
+       ======================================================================== -->
+  <script>
+    /* ========================================================================
+       PAINEL DE CONFIGURAÇÃO CENTRAL — EDITE AQUI NO VS CODE!
+       Basta trocar os links das imagens, vídeo (.mp4), música (.mp3) e datas.
+       ======================================================================== */
+    const CONFIG_CASAMENTO = {
+      // 1. DADOS DOS NOIVOS
+      noivoPrimeiroNome: 'Eliseu',
+      noivaPrimeiroNome: 'Rabeca',
+      noivoNomeCompleto: 'Eliseu Machava',
+      noivaNomeCompleto: 'Rabeca Machava',
+      inicialNoivo: 'E',
+      inicialNoiva: 'R',
+
+      // 2. DATA E LOCAL DO CASAMENTO
+      dataISO: '2026-10-10T09:30:00', // Formato: AAAA-MM-DDTHH:MM:SS (para a contagem regressiva e agenda .ics)
+      dataCurta: '10 . 10 . 2026',
+      dataExtensoHero: 'Sábado • 10 Outubro 2026',
+      dataTituloPrograma: 'Sábado, 10 Out 2026',
+      dataHoraLegenda: '10 de Outubro de 2026 • 09H30',
+      prazoRsvp: 'Por favor, confirme a sua presença até 20 de Setembro de 2026',
+      cidadePais: 'Maputo • Moçambique',
+
+      // 3. MÚSICA DE FUNDO (Coloque o caminho do MP3 real, ex: './audio/musica-noivos.mp3')
+      // Se ficar vazio '', toca automaticamente uma melodia romântica de piano sintetizada.
+      musicaUrl: '',
+
+      // 4. FOTOS PRINCIPAIS & VÍDEO PRÉ-WEDDING (Troque pelos caminhos locais, ex: './img/hero.jpg')
+      fotoHero: 'https://images.unsplash.com/photo-1606216794074-735e91aa2c92?auto=format&fit=crop&w=1080&q=85',
+      fotoCasal1: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=800&q=85',
+      fotoCasal2: 'https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&w=600&q=85',
+      fotoCasal3: 'https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=600&q=85',
+      fotoFinal: 'https://images.unsplash.com/photo-1544078751-58fee2d8a03b?auto=format&fit=crop&w=700&q=85',
+
+      // Vídeo Pré-Wedding (Coloque o caminho do MP4 real, ex: './video/prewedding.mp4')
+      videoPreWeddingUrl: '',
+      videoPreWeddingCapa: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85',
+
+      // 5. VERSÍCULO & TEXTO DO CONVITE
+      versiculoTexto: '“Acima de tudo, revistam-se do amor, que é o elo perfeito.”',
+      versiculoRef: '— Colossenses 3:14',
+      textoConvite: '“Com a bênção de Deus e de seus pais, temos a honra de convidá-lo(a) para a celebração do nosso enlace matrimonial.”',
+
+      // 6. NOSSA HISTÓRIA (3 Capítulos na Linha do Tempo)
+      historia: [
+        {
+          ano: 'O Início',
+          titulo: 'O Primeiro Encontro',
+          descricao: 'Onde dois caminhos se cruzaram sob o propósito de Deus e uma simples conversa transformou-se no começo da nossa história.',
+          icone: 'heart'
+        },
+        {
+          ano: 'O Compromisso',
+          titulo: 'O Pedido Inesquecível',
+          descricao: 'Com o coração cheio de certeza e gratidão, dissemos o primeiro “Sim” para construir uma vida inteira lado a lado.',
+          icone: 'rings'
+        },
+        {
+          ano: '10 Outubro 2026',
+          titulo: 'O Nosso Para Sempre',
+          descricao: 'Diante de Deus, das nossas famílias e amigos queridos, selaremos a nossa aliança eterna.',
+          icone: 'sparkle'
+        }
+      ],
+
+      // 7. DECLARAÇÕES INDIVIDUAIS
+      declaracoes: {
+        noiva: {
+          badge: 'Palavras da Noiva',
+          title: 'Para o Meu Eliseu',
+          avatar: 'https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&w=400&q=85',
+          body: '“Desde o momento em que os nossos caminhos se cruzaram, descobri o verdadeiro significado de paz e propósito. És a minha resposta de oração, o meu melhor amigo e o porto seguro onde quero construir a nossa família todos os dias.”',
+          sign: 'Com todo o meu amor, Rabeca'
+        },
+        noivo: {
+          badge: 'Palavras do Noivo',
+          title: 'Para a Minha Rabeca',
+          avatar: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=400&q=85',
+          body: '“Olhar para ti é ter a certeza de que Deus cuidou de cada detalhe da minha vida. Prometo amar-te, honrar-te e caminhar ao teu lado em cada estação, celebrando a nossa união hoje e por toda a eternidade.”',
+          sign: 'Para sempre teu, Eliseu'
+        }
+      },
+
+      // 8. PROGRAMA DO EVENTO (3 Etapas)
+      programa: [
+        {
+          hora: '09H30',
+          etapa: 'Etapa 01',
+          titulo: 'Cerimónia Civil',
+          local: 'Serena Polana Hotel • Maputo',
+          mapaUrl: 'https://www.google.com/maps/search/?api=1&query=Polana+Serena+Hotel+Maputo',
+          icone: 'rings'
+        },
+        {
+          hora: '11H00',
+          etapa: 'Etapa 02',
+          titulo: 'Cerimónia Religiosa',
+          local: 'Igreja Alfa & Omega',
+          mapaUrl: 'https://www.google.com/maps/search/?api=1&query=Igreja+Alfa+e+Omega+Maputo',
+          icone: 'church'
+        },
+        {
+          hora: '14H30',
+          etapa: 'Etapa 03',
+          titulo: "Copo d'Água",
+          local: 'Onix Eventos',
+          mapaUrl: 'https://www.google.com/maps/search/?api=1&query=Onix+Eventos+Maputo',
+          icone: 'toast'
+        }
+      ],
+
+      // 9. GALERIA DE 9 FOTOS (Troque pelas 9 fotos reais do casal)
+      galeriaFotos: [
+        { url: 'https://images.unsplash.com/photo-1606216794074-735e91aa2c92?auto=format&fit=crop&w=900&q=85', caption: 'O início do nosso para sempre' },
+        { url: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=900&q=85', caption: 'Caminhando lado a lado' },
+        { url: 'https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&w=900&q=85', caption: 'Olhares que dizem tudo' },
+        { url: 'https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=900&q=85', caption: 'Cumplicidade e alegria' },
+        { url: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85', caption: 'Sob a bênção de Deus' },
+        { url: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=85', caption: 'Detalhes de um sonho' },
+        { url: 'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=85', caption: 'Promessas eternas' },
+        { url: 'https://images.unsplash.com/photo-1544078751-58fee2d8a03b?auto=format&fit=crop&w=900&q=85', caption: 'O amor é o elo perfeito' },
+        { url: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=85', caption: 'Contando os dias' }
+      ],
+
+      // 10. WHATSAPP DA LDNCREATIVE (Formato internacional sem +, ex: '258840000000')
+      whatsappLDNcreative: ''
+    };
+
+    /* ========================================================================
+       MOTOR DO CONVITE DIGITAL — NÃO PRECISA EDITAR ABAIXO DESTA LINHA
+       ======================================================================== */
+    let currentGuestName = '';
+    let lockedSeatsCount = null;
+    let galleryItems = [];
+
+    function hydrateFromConfig() {
+      // Preenche todos os textos marcados com data-cfg
+      document.querySelectorAll('[data-cfg]').forEach((el) => {
+        const key = el.getAttribute('data-cfg');
+        if (CONFIG_CASAMENTO[key]) {
+          el.textContent = CONFIG_CASAMENTO[key];
+        }
+      });
+
+      // Atualiza imagens principais
+      document.getElementById('hero-bg-img').src = CONFIG_CASAMENTO.fotoHero;
+      document.getElementById('couple-photo-1').src = CONFIG_CASAMENTO.fotoCasal1;
+      document.getElementById('couple-photo-2').src = CONFIG_CASAMENTO.fotoCasal2;
+      document.getElementById('couple-photo-3').src = CONFIG_CASAMENTO.fotoCasal3;
+      document.getElementById('final-portrait-img').src = CONFIG_CASAMENTO.fotoFinal;
+      document.getElementById('video-poster-img').src = CONFIG_CASAMENTO.videoPreWeddingCapa;
+
+      // Configura link WhatsApp LDNcreative
+      const waBase = CONFIG_CASAMENTO.whatsappLDNcreative
+        ? `https://wa.me/${CONFIG_CASAMENTO.whatsappLDNcreative}`
+        : 'https://wa.me/';
+      const waText = encodeURIComponent(
+        `Olá LDNcreative! Vi o convite digital de ${CONFIG_CASAMENTO.noivoPrimeiroNome} & ${CONFIG_CASAMENTO.noivaPrimeiroNome} e gostaria de criar um convite exclusivo como este.`
+      );
+      document.getElementById('ldncreative-cta-link').href = `${waBase}?text=${waText}`;
+
+      // Monta array combinado da galeria (9 fotos + 1 vídeo)
+      galleryItems = [
+        ...CONFIG_CASAMENTO.galeriaFotos.slice(0, 9).map((f) => ({ type: 'image', url: f.url, caption: f.caption })),
+        {
+          type: 'video',
+          url: CONFIG_CASAMENTO.videoPreWeddingUrl,
+          poster: CONFIG_CASAMENTO.videoPreWeddingCapa,
+          caption: `Filme Pré-Wedding • ${CONFIG_CASAMENTO.noivoPrimeiroNome} & ${CONFIG_CASAMENTO.noivaPrimeiroNome}`
+        }
+      ];
+
+      renderStoryTimeline();
+      renderProgramCards();
+      renderGallery();
+    }
+
+    function renderStoryTimeline() {
+      const icons = {
+        heart: '<path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />',
+        rings: '<circle cx="9" cy="13" r="5" /><circle cx="15" cy="13" r="5" />',
+        sparkle: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.364-6.364l-1.414 1.414M7.05 16.95l-1.414 1.414m12.728 0l-1.414-1.414M7.05 7.05L5.636 5.636" />'
+      };
+
+      const container = document.getElementById('story-timeline');
+      container.innerHTML =
+        `<div class="absolute left-5 top-4 bottom-4 w-[1px] bg-gradient-to-b from-gold/25 via-gold to-gold/25 pointer-events-none"></div>` +
+        CONFIG_CASAMENTO.historia
+          .map(
+            (item) => `
+          <div class="relative pl-14">
+            <div class="absolute left-0 top-1 w-10 h-10 rounded-full bg-ivory border border-gold/60 flex items-center justify-center text-gold-dark shadow-sm">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+                ${icons[item.icone] || icons.heart}
+              </svg>
+            </div>
+            <div class="bg-ivory rounded-2xl p-4 border border-gold/30 shadow-sm">
+              <span class="text-[10px] uppercase tracking-[0.24em] text-gold-dark font-semibold">${item.ano}</span>
+              <h4 class="font-serif text-xl text-charcoal font-semibold mt-0.5">${item.titulo}</h4>
+              <p class="text-xs text-charcoal/75 leading-relaxed mt-1">${item.descricao}</p>
+            </div>
+          </div>
+        `
+          )
+          .join('');
+    }
+
+    function renderProgramCards() {
+      const icons = {
+        rings: '<circle cx="9" cy="14" r="5" /><circle cx="15" cy="14" r="5" /><path stroke-linecap="round" stroke-linejoin="round" d="M12 6l1.5-2h-3L12 6z" />',
+        church: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 3v4m-2-2h4M6 21V11l6-4 6 4v10M10 21v-5a2 2 0 114 0v5" />',
+        toast: '<path stroke-linecap="round" stroke-linejoin="round" d="M8 21h8m-4-6v6M7 4h10l-1 6a4 4 0 01-8 0L7 4z" />'
+      };
+
+      const container = document.getElementById('program-cards');
+      container.innerHTML =
+        `<div class="absolute left-7 top-8 bottom-8 w-[1px] bg-gradient-to-b from-gold/20 via-gold to-gold/20 pointer-events-none"></div>` +
+        CONFIG_CASAMENTO.programa
+          .map(
+            (ev) => `
+          <div class="reveal-up relative bg-white rounded-2xl p-5 border border-gold/35 shadow-luxury flex items-start gap-4">
+            <div class="w-11 h-11 rounded-full bg-gold-pale border border-gold/50 flex items-center justify-center shrink-0 z-10 text-gold-dark">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                ${icons[ev.icone] || icons.rings}
+              </svg>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between">
+                <span class="inline-block px-2.5 py-0.5 rounded-full bg-botanical text-gold-light text-[11px] font-semibold tracking-widest">
+                  ${ev.hora}
+                </span>
+                <span class="text-[10px] uppercase tracking-widest text-charcoal/50">${ev.etapa}</span>
+              </div>
+              <h4 class="font-serif text-2xl text-charcoal font-semibold mt-1.5">${ev.titulo}</h4>
+              <p class="text-sm text-charcoal/75 font-normal mt-0.5">${ev.local}</p>
+              <a
+                href="${ev.mapaUrl}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-3.5 inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-gold text-xs font-medium text-charcoal hover:bg-gold hover:text-white transition active:scale-95"
+              >
+                <svg class="w-3.5 h-3.5 text-gold-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+                Direcções
+              </a>
+            </div>
+          </div>
+        `
+          )
+          .join('');
+    }
+
+    /* ------------------------------------------------------------------------
+       PERSONALIZAÇÃO DINÂMICA VIA URL (INTEGRAÇÃO COM BOT DE WHATSAPP)
+       Exemplos:
+       ?convidado=Carlos+Mabjaia
+       ?convidado=Carlos+Mabjaia&lugares=2
+       ------------------------------------------------------------------------ */
+    function sanitizeText(raw) {
+      if (!raw) return '';
+      return raw.replace(/[<>]/g, '').replace(/\+/g, ' ').trim().slice(0, 80);
+    }
+
+    function applyGuestPersonalization() {
+      const searchParams = new URLSearchParams(window.location.search);
+      const hashQuery = window.location.hash.includes('?')
+        ? window.location.hash.split('?')[1]
+        : window.location.hash.replace(/^#/, '');
+      const hashParams = new URLSearchParams(hashQuery);
+
+      const rawName =
+        searchParams.get('convidado') ||
+        searchParams.get('nome') ||
+        searchParams.get('guest') ||
+        hashParams.get('convidado') ||
+        hashParams.get('nome') ||
+        hashParams.get('guest');
+
+      const rawSeats =
+        searchParams.get('lugares') ||
+        searchParams.get('convites') ||
+        searchParams.get('seats') ||
+        hashParams.get('lugares') ||
+        hashParams.get('convites');
+
+      const guestName = sanitizeText(rawName);
+      const seatsCount = parseInt(rawSeats, 10);
+
+      if (guestName) {
+        currentGuestName = guestName;
+        document.getElementById('welcome-guest-heading').textContent = `Bem-vindo(a), ${guestName}`;
+        document.getElementById('envelope-guest-preview').textContent = `Especialmente para ${guestName}`;
+        document.getElementById('envelope-vip-text').textContent = `Convite para ${guestName}`;
+        document.getElementById('envelope-vip-ribbon').classList.remove('hidden');
+
+        const rsvpNameInput = document.getElementById('guest-name');
+        if (rsvpNameInput && !rsvpNameInput.value) {
+          rsvpNameInput.value = guestName;
+        }
+      }
+
+      if (!isNaN(seatsCount) && seatsCount > 0) {
+        lockedSeatsCount = seatsCount;
+        const welcomeSeats = document.getElementById('welcome-guest-seats');
+        welcomeSeats.textContent = seatsCount === 1 ? 'Reservado para 1 lugar' : `Reservado para ${seatsCount} lugares`;
+        welcomeSeats.classList.remove('hidden');
+
+        const seatsSelect = document.getElementById('guest-seats-select');
+        if (seatsSelect) {
+          seatsSelect.innerHTML = `<option value="${seatsCount}" selected>${seatsCount} ${seatsCount === 1 ? 'Lugar Reservado' : 'Lugares Reservados'}</option>`;
+        }
+      }
+    }
+
+    /* ------------------------------------------------------------------------
+       ÁUDIO DE FUNDO (MP3 REAL SE CONFIGURADO OU SINTETIZADOR ROMÂNTICO)
+       ------------------------------------------------------------------------ */
+    let audioCtx = null;
+    let isMusicPlaying = false;
+    let melodyTimer = null;
+    let usingRealAudio = false;
+
+    function startRomanticMusic() {
+      const bgAudio = document.getElementById('bg-audio');
+
+      if (CONFIG_CASAMENTO.musicaUrl && CONFIG_CASAMENTO.musicaUrl.trim() !== '') {
+        if (!bgAudio.src) {
+          bgAudio.src = CONFIG_CASAMENTO.musicaUrl;
+        }
+        bgAudio
+          .play()
+          .then(() => {
+            usingRealAudio = true;
+            isMusicPlaying = true;
+            updateMusicUI();
+          })
+          .catch(() => {
+            startSynthFallback();
+          });
+        return;
+      }
+
+      startSynthFallback();
+    }
+
+    function startSynthFallback() {
+      try {
+        if (!audioCtx) {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          audioCtx = new AudioContextClass();
+        }
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+        if (isMusicPlaying) return;
+
+        usingRealAudio = false;
+        isMusicPlaying = true;
+        updateMusicUI();
+
+        const chords = [
+          [261.63, 329.63, 392.0, 523.25],
+          [196.0, 246.94, 293.66, 493.88],
+          [220.0, 261.63, 329.63, 440.0],
+          [174.61, 220.0, 261.63, 349.23]
+        ];
+        let step = 0;
+
+        const playArpeggio = () => {
+          if (!isMusicPlaying || !audioCtx) return;
+          const chord = chords[Math.floor(step / 4) % chords.length];
+          const freq = chord[step % chord.length];
+
+          const now = audioCtx.currentTime;
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, now);
+
+          gain.gain.setValueAtTime(0.0001, now);
+          gain.gain.exponentialRampToValueAtTime(0.045, now + 0.15);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + 2.2);
+
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+
+          osc.start(now);
+          osc.stop(now + 2.25);
+
+          step++;
+        };
+
+        playArpeggio();
+        melodyTimer = setInterval(playArpeggio, 850);
+      } catch (e) {
+        console.warn('Áudio aguardando interação:', e);
+      }
+    }
+
+    function stopRomanticMusic() {
+      isMusicPlaying = false;
+      if (usingRealAudio) {
+        document.getElementById('bg-audio').pause();
+      }
+      if (melodyTimer) {
+        clearInterval(melodyTimer);
+        melodyTimer = null;
+      }
+      updateMusicUI();
+    }
+
+    function toggleMusic() {
+      if (isMusicPlaying) {
+        stopRomanticMusic();
+      } else {
+        startRomanticMusic();
+      }
+    }
+
+    function updateMusicUI() {
+      const bars = document.getElementById('music-bars');
+      const label = document.getElementById('music-label');
+      if (isMusicPlaying) {
+        bars.classList.add('music-playing');
+        label.textContent = 'Pausar';
+      } else {
+        bars.classList.remove('music-playing');
+        label.textContent = 'Música';
+      }
+    }
+
+    /* ------------------------------------------------------------------------
+       ABERTURA 3D DO ENVELOPE
+       ------------------------------------------------------------------------ */
+    function openInvitation() {
+      const overlay = document.getElementById('envelope-overlay');
+      if (overlay.classList.contains('envelope-overlay-active')) return;
+
+      overlay.classList.add('envelope-overlay-active');
+      startRomanticMusic();
+
+      setTimeout(() => {
+        overlay.classList.add('opened');
+      }, 1350);
+    }
+
+    document.getElementById('open-envelope-btn').addEventListener('click', openInvitation);
+
+    /* ------------------------------------------------------------------------
+       DOWNLOAD DE EVENTO PARA A AGENDA DO TELEMÓVEL (.ICS)
+       ------------------------------------------------------------------------ */
+    function downloadCalendarICS() {
+      const start = new Date(CONFIG_CASAMENTO.dataISO);
+      const end = new Date(start.getTime() + 6 * 60 * 60 * 1000);
+      const formatICSDate = (d) => d.toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+
+      const icsContent = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//LDNcreative//Convite Casamento//PT',
+        'BEGIN:VEVENT',
+        `DTSTART:${formatICSDate(start)}`,
+        `DTEND:${formatICSDate(end)}`,
+        `SUMMARY:Casamento ${CONFIG_CASAMENTO.noivoPrimeiroNome} & ${CONFIG_CASAMENTO.noivaPrimeiroNome}`,
+        `DESCRIPTION:Celebração do enlace matrimonial de ${CONFIG_CASAMENTO.noivoNomeCompleto} & ${CONFIG_CASAMENTO.noivaNomeCompleto}.`,
+        `LOCATION:${CONFIG_CASAMENTO.programa[0]?.local || CONFIG_CASAMENTO.cidadePais}`,
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+
+      const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `Casamento-${CONFIG_CASAMENTO.noivoPrimeiroNome}-${CONFIG_CASAMENTO.noivaPrimeiroNome}.ics`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    /* ------------------------------------------------------------------------
+       GALERIA & LIGHTBOX (SUPORTA 9 FOTOS + VÍDEO MP4 REAL)
+       ------------------------------------------------------------------------ */
+    let currentLightboxIndex = 0;
+
+    function renderGallery() {
+      const grid = document.getElementById('gallery-grid');
+      grid.innerHTML = galleryItems
+        .slice(0, 9)
+        .map(
+          (item, idx) => `
+          <button
+            type="button"
+            onclick="openLightbox(${idx})"
+            class="aspect-square rounded-xl overflow-hidden border border-gold/30 shadow-sm relative group focus:outline-none"
+          >
+            <img
+              src="${item.url}"
+              onerror="this.src='https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80'"
+              alt="${item.caption}"
+              loading="lazy"
+              class="w-full h-full object-cover transition duration-500 group-hover:scale-110"
+            />
+            <div class="absolute inset-0 bg-charcoal/0 group-hover:bg-charcoal/20 transition"></div>
+          </button>
+        `
+        )
+        .join('');
+    }
+
+    function openLightbox(index) {
+      currentLightboxIndex = index;
+      updateLightboxView();
+      const modal = document.getElementById('lightbox-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function navigateLightbox(dir) {
+      currentLightboxIndex = (currentLightboxIndex + dir + galleryItems.length) % galleryItems.length;
+      updateLightboxView();
+    }
+
+    function updateLightboxView() {
+      const item = galleryItems[currentLightboxIndex];
+      const container = document.getElementById('lightbox-media-container');
+      const counter = document.getElementById('lightbox-counter');
+      const caption = document.getElementById('lightbox-caption');
+
+      counter.textContent = `${currentLightboxIndex + 1} / ${galleryItems.length}`;
+      caption.textContent = item.caption;
+
+      if (item.type === 'image') {
+        container.innerHTML = `
+          <img
+            src="${item.url}"
+            alt="${item.caption}"
+            class="max-h-[72vh] w-full object-contain"
+          />
+        `;
+      } else if (item.url && item.url.trim() !== '') {
+        // Vídeo MP4 real do casal
+        stopRomanticMusic();
+        container.innerHTML = `
+          <video
+            src="${item.url}"
+            poster="${item.poster}"
+            controls
+            autoplay
+            playsinline
+            class="max-h-[72vh] w-full bg-black"
+          ></video>
+        `;
+      } else {
+        // Capa visual enquanto o MP4 real não é inserido no CONFIG_CASAMENTO
+        container.innerHTML = `
+          <div class="relative w-full aspect-video bg-charcoal flex flex-col items-center justify-center p-6 text-center">
+            <img src="${item.poster}" alt="Vídeo Pré-Wedding" class="absolute inset-0 w-full h-full object-cover opacity-40 animate-ken-burns" />
+            <div class="relative z-10 bg-charcoal/75 backdrop-blur-md border border-gold/50 rounded-2xl p-5 max-w-xs">
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold text-white text-[10px] uppercase tracking-widest mb-2">
+                Filme Pré-Wedding
+              </span>
+              <h5 class="font-serif text-2xl text-ivory font-semibold">${CONFIG_CASAMENTO.noivoPrimeiroNome} &amp; ${CONFIG_CASAMENTO.noivaPrimeiroNome}</h5>
+              <p class="text-xs text-ivory/85 mt-1.5 leading-relaxed">
+                Cada momento da nossa história preparado com amor para celebrar convosco.
+              </p>
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    /* ------------------------------------------------------------------------
+       MODAL DE DECLARAÇÃO DOS NOIVOS
+       ------------------------------------------------------------------------ */
+    function openDeclaration(who) {
+      const data = CONFIG_CASAMENTO.declaracoes[who];
+      document.getElementById('decl-avatar').src = data.avatar;
+      document.getElementById('decl-badge').textContent = data.badge;
+      document.getElementById('decl-title').textContent = data.title;
+      document.getElementById('decl-body').textContent = data.body;
+      document.getElementById('decl-sign').textContent = data.sign;
+
+      const modal = document.getElementById('declaration-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal(id) {
+      const modal = document.getElementById(id);
+      if (id === 'lightbox-modal') {
+        document.getElementById('lightbox-media-container').innerHTML = '';
+      }
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    /* ------------------------------------------------------------------------
+       FORMULÁRIO RSVP + EMISSÃO DO PASSE VIP DIGITAL
+       ------------------------------------------------------------------------ */
+    document.getElementById('rsvp-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('guest-name').value.trim();
+      const attendance = document.querySelector('input[name="attendance"]:checked').value;
+      const seats = lockedSeatsCount || parseInt(document.getElementById('guest-seats-select').value, 10) || 1;
+
+      document.getElementById('rsvp-form').classList.add('hidden');
+      const successBox = document.getElementById('rsvp-success');
+      const summary = document.getElementById('rsvp-summary-text');
+      const vipCard = document.getElementById('vip-pass-card');
+
+      if (attendance === 'Sim') {
+        summary.textContent = `Confirmação registada para ${name}. Será uma alegria imensa celebrar convosco!`;
+        document.getElementById('vip-pass-name').textContent = name;
+        document.getElementById('vip-pass-seats').textContent = seats === 1 ? '1 Lugar' : `${seats} Lugares`;
+        const randomCode = Math.floor(1000 + Math.random() * 9000);
+        document.getElementById('vip-pass-code').textContent = `#${CONFIG_CASAMENTO.inicialNoivo}${CONFIG_CASAMENTO.inicialNoiva}-${randomCode}`;
+        vipCard.classList.remove('hidden');
+      } else {
+        summary.textContent = `Resposta registada para ${name}. Agradecemos imenso o carinho e a consideração.`;
+        vipCard.classList.add('hidden');
+      }
+
+      successBox.classList.remove('hidden');
+    });
+
+    function resetRsvp() {
+      document.getElementById('rsvp-success').classList.add('hidden');
+      document.getElementById('rsvp-form').classList.remove('hidden');
+    }
+
+    /* ------------------------------------------------------------------------
+       PARTILHA NO WHATSAPP
+       ------------------------------------------------------------------------ */
+    function shareWhatsApp() {
+      const greeting = currentGuestName ? `Olá ${currentGuestName}! ` : '';
+      const message = encodeURIComponent(
+        `${greeting}✨ Convite de Casamento — ${CONFIG_CASAMENTO.noivoPrimeiroNome} & ${CONFIG_CASAMENTO.noivaPrimeiroNome} ✨\n\n` +
+          `Com a bênção de Deus, temos a honra de convidá-lo(a) para o nosso casamento (${CONFIG_CASAMENTO.dataExtensoHero}).\n\n` +
+          'Abra o seu convite digital interativo: ' +
+          window.location.href
+      );
+      window.open(`https://wa.me/?text=${message}`, '_blank', 'noopener,noreferrer');
+    }
+
+    /* ------------------------------------------------------------------------
+       CONTAGEM REGRESSIVA AO VIVO
+       ------------------------------------------------------------------------ */
+    function startCountdown() {
+      let targetDate = new Date(CONFIG_CASAMENTO.dataISO).getTime();
+      if (isNaN(targetDate) || Date.now() > targetDate) {
+        targetDate = Date.now() + 142 * 24 * 60 * 60 * 1000;
+      }
+
+      const updateTimer = () => {
+        const now = Date.now();
+        const diff = Math.max(0, targetDate - now);
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const mins = Math.floor((diff / (1000 * 60)) % 60);
+        const secs = Math.floor((diff / 1000) % 60);
+
+        document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+        document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+        document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+        document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+      };
+
+      updateTimer();
+      setInterval(updateTimer, 1000);
+    }
+
+    /* ------------------------------------------------------------------------
+       PARTÍCULAS DOURADAS SUTIS & SCROLL REVEAL
+       ------------------------------------------------------------------------ */
+    function initGoldParticles() {
+      const canvas = document.getElementById('gold-dust-canvas');
+      const ctx = canvas.getContext('2d');
+      let particles = [];
+
+      const resize = () => {
+        canvas.width = canvas.offsetWidth;
+        canvas.height = canvas.offsetHeight;
+      };
+      resize();
+      window.addEventListener('resize', resize);
+
+      for (let i = 0; i < 26; i++) {
+        particles.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          r: Math.random() * 1.9 + 0.6,
+          vy: -(Math.random() * 0.25 + 0.08),
+          vx: (Math.random() - 0.5) * 0.18,
+          alpha: Math.random() * 0.55 + 0.2
+        });
+      }
+
+      function animate() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        particles.forEach((p) => {
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.y < -5) p.y = canvas.height + 5;
+          if (p.x < -5) p.x = canvas.width + 5;
+          if (p.x > canvas.width + 5) p.x = -5;
+
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(201, 162, 39, ${p.alpha})`;
+          ctx.fill();
+        });
+        requestAnimationFrame(animate);
+      }
+      animate();
+    }
+
+    function initScrollReveal() {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+
+      document.querySelectorAll('.reveal-up').forEach((el) => observer.observe(el));
+    }
+
+    ['declaration-modal', 'lightbox-modal'].forEach((id) => {
+      document.getElementById(id).addEventListener('click', function (e) {
+        if (e.target === this) closeModal(id);
+      });
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      hydrateFromConfig();
+      applyGuestPersonalization();
+      startCountdown();
+      initGoldParticles();
+      initScrollReveal();
+    });
+  </script>
+</body>
+</html>
